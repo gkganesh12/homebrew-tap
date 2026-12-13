@@ -1,5 +1,12 @@
 # Gkganesh12 Tap
 
+## Formulae
+
+| Formula | Description |
+|---|---|
+| `gk-stack` | See [Formula/gk-stack.rb](Formula/gk-stack.rb) |
+| [`execlock`](https://github.com/gkganesh12/execlock) | Pin and guard the files AI coding agents and IDEs execute automatically |
+
 ## How do I install these formulae?
 
 `brew install gkganesh12/tap/<formula>`
