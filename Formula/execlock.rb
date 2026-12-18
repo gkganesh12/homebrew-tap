@@ -7,23 +7,23 @@ class Execlock < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/gkganesh12/execlock/releases/download/v0.3.0/execlock-x86_64-apple-darwin.tar.gz"
-      sha256 "0070ec62828ba07b032c89944133df01bf184bd62bbce51a38f2867860cf3164"
+      url "https://github.com/gkganesh12/execlock/releases/download/v0.5.0/execlock-x86_64-apple-darwin.tar.gz"
+      sha256 "fbc550ea1df7b0f0c63b4967202d2d8b1bfec8ec123190644e854d07921f7c33"
     end
     on_arm do
-      url "https://github.com/gkganesh12/execlock/releases/download/v0.3.0/execlock-aarch64-apple-darwin.tar.gz"
-      sha256 "1a479c06b9288951e96bf90cb387ba93831f84bfd68c28f0bba50cfbfc5a05e7"
+      url "https://github.com/gkganesh12/execlock/releases/download/v0.5.0/execlock-aarch64-apple-darwin.tar.gz"
+      sha256 "6b9d78f2bbb722e19408dcb5ac2d410bca5dc2e0537fcbcf531f9f4885176211"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gkganesh12/execlock/releases/download/v0.3.0/execlock-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "64c42581e584ba26ea17c9e718b3b6e6ed9c9c86e237263ab8cdf06a213efb4f"
+      url "https://github.com/gkganesh12/execlock/releases/download/v0.5.0/execlock-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "65d52abb6ff886132ff540905641a8f31ece8db286326d3f073194e3886fa4ab"
     end
     on_arm do
-      url "https://github.com/gkganesh12/execlock/releases/download/v0.3.0/execlock-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "55f48246f1bb93ac51c8c34e0fd8f8226369c6c37bc33744bad211154b746efc"
+      url "https://github.com/gkganesh12/execlock/releases/download/v0.5.0/execlock-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "39ad9f19bca4f925fec8f05a35b98cb917ebef8cf836c5f6d675936c5242ac92"
     end
   end
 
